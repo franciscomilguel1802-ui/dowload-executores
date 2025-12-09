@@ -1,0 +1,105 @@
+local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
+
+local Window = Rayfield:CreateWindow({
+   Name = "Script by Miguel",
+   LoadingTitle = "Carregando...",
+   LoadingSubtitle = "Loading",
+   ConfigurationSaving = {
+      Enabled = true,
+      FolderName = "MiguelScript",
+      FileName = "Config"
+   },
+   Discord = {
+      Enabled = false,
+      Invite = "noinvitelink",
+      RememberJoins = true
+   },
+   KeySystem = false
+})
+
+-- Tab Delta (mantido)
+local DeltaTab = Window:CreateTab("Delta", 4483362458)
+DeltaTab:CreateParagraph({Title = "🟢", Content = "Delta disponível"})
+DeltaTab:CreateButton({
+   Name = "Download Delta",
+   Callback = function()
+      setclipboard("https://deltaexploits.gg/")
+      Rayfield:Notify({Title = "Delta", Content = "Link copiado!", Duration = 4})
+   end,
+})
+DeltaTab:CreateParagraph({
+   Title = "Como fazer o download",
+   Content = "Pegue o texto copiado, vá até seu navegador e pesquise.\nColoque seu link copiado e procure o botão de download.\nAo clicar apenas espere e instale com segurança, 100% seguro"
+})
+
+-- Tab Krnl (mantido)
+local KrnlTab = Window:CreateTab("Krnl", 4483362458)
+KrnlTab:CreateParagraph({Title = "🔴", Content = "Krnl indisponível"})
+KrnlTab:CreateButton({
+   Name = "Copiar Link Krnl",
+   Callback = function()
+      setclipboard("https://krnl.vip/download/")
+      Rayfield:Notify({Title = "Krnl", Content = "Link copiado (MAS NÃO BAIXE)!", Duration = 4})
+   end,
+})
+KrnlTab:CreateParagraph({
+   Title = "Como baixar (NÃO BAIXE)",
+   Content = "O Krnl é um dos melhores executores, mas por algumas notificações parece que foi vendido para o Roblox.\nSe você usar a chance de tomar ban é de 99%, NÃO instale"
+})
+
+-- Tab Fluxus (mantido)
+local FluxusTab = Window:CreateTab("Fluxus", 4483362458)
+FluxusTab:CreateParagraph({Title = "🟠", Content = "Fluxus status incerto"})
+FluxusTab:CreateButton({
+   Name = "Copiar Link Fluxus",
+   Callback = function()
+      setclipboard("https://fluxus.team/")
+      Rayfield:Notify({Title = "Fluxus", Content = "Link copiado!", Duration = 4})
+   end,
+})
+FluxusTab:CreateParagraph({
+   Title = "Está funcionando?",
+   Content = "Fluxus um dos melhores executores de mobile, ele era considerado um dos melhores porém parou de atualizar.\nVisualizando o site oficial deles, parece que o executor voltou, mas não recomendo instalar.\nInstale por seu risco, não venha colocar a culpa em mim."
+})
+
+-- Tab Arceus X (mantido)
+local ArceusXTab = Window:CreateTab("Arceus X", 4483362458)
+ArceusXTab:CreateParagraph({Title = "🟡", Content = "Arceus X status médio"})
+ArceusXTab:CreateButton({
+   Name = "Copiar Link Arceus X",
+   Callback = function()
+      setclipboard("https://spdmteam.com/index")
+      Rayfield:Notify({Title = "Arceus X", Content = "Link copiado!", Duration = 4})
+   end,
+})
+ArceusXTab:CreateParagraph({
+   Title = "Dando ban?",
+   Content = "O executor Arceus X é muito bom não posso dizer que é o melhor pois Fluxus trapaceia ele, porém várias pessoas afirma que o Arceus X está dando ban.\nNão posso afirmar isso se for usar, use em uma alt.\nInstale pelo seu risco, não venha a me culpar."
+})
+
+-- Tab Como fazer o download (mantido)
+local DownloadTab = Window:CreateTab("Como fazer o download", 4483362458)
+DownloadTab:CreateParagraph({
+   Title = "Como baixar e seguro",
+   Content = "Executores de mobile são os mais seguros, todos que estão nesse gui são quase seguros, a maioria está sendo detectada, o único que não está perfeitamente é o Delta, recomendo ele."
+})
+DownloadTab:CreateParagraph({
+   Title = "Conclusão da IA",
+   Content = "Baixar executors é arriscado e viola os termos do Roblox. Isso pode resultar em ban permanente da sua conta principal.\nSempre use contas alternativas (alts) para testar executors.\nO Delta (🟢) é o mais seguro atualmente. Os outros têm alto risco de detecção e ban.\nNUNCA use na sua conta principal. Instale por sua conta e risco."
+})
+
+-- ÚLTIMA Tab: Melhor executor
+local MelhorExecutorTab = Window:CreateTab("Melhor executor", 4483362458)
+
+-- Botão não clicável - Melhor executor recomendado
+MelhorExecutorTab:CreateParagraph({
+   Title = "Melhor executor recomendado",
+   Content = "O Delta é o melhor executor porque está ativamente atualizado e não está sendo detectado pelo Roblox atualmente.\nKrnl foi vendido, Fluxus parou de atualizar, Arceus X está dando ban.\nSe quiser baixar outros executores está tendo risco de ban.\nLink oficial Delta: https://deltaexploits.gg/"
+})
+
+Rayfield:Notify({
+   Title = "SCRIPT FINALIZADO!",
+   Content = "6 tabs completas: 4 Executors + Download Guide + Melhor Executor!",
+   Duration = 6,
+   Image = 4483362458
+})
